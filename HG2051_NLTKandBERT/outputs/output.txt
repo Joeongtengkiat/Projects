@@ -1,0 +1,47 @@
+POS tagging accuracy on UDT datasets: 0.9775
+              precision    recall  f1-score   support
+
+         ADJ       0.96      0.96      0.96      4902
+         ADP       0.95      0.97      0.96      1134
+         ADV       0.97      0.98      0.97      6511
+         AUX       0.98      0.99      0.98      3409
+       CCONJ       0.99      0.99      0.99      2510
+         DET       0.91      0.93      0.92      1142
+        INTJ       0.85      0.83      0.84       129
+        NOUN       0.98      0.98      0.98     15336
+         NUM       0.97      0.95      0.96      1104
+        PRON       0.98      0.98      0.98      3425
+       PROPN       0.96      0.95      0.96      3805
+       PUNCT       1.00      1.00      1.00      9939
+       SCONJ       0.98      0.98      0.98      1459
+         SYM       0.85      0.73      0.79        63
+        VERB       0.99      0.98      0.98      6746
+           X       0.78      0.53      0.63        75
+
+    accuracy                           0.98     61689
+   macro avg       0.94      0.92      0.93     61689
+weighted avg       0.98      0.98      0.98     61689
+
+
+POS tagging accuracy on Bible verses: 0.8837
+              precision    recall  f1-score   support
+
+         ADJ       0.53      0.40      0.45       401
+         ADP       0.58      0.41      0.48       214
+         ADV       0.43      0.80      0.56       287
+         AUX       0.91      0.90      0.90       431
+       CCONJ       0.99      0.99      0.99      1242
+         DET       0.02      0.05      0.03        22
+        INTJ       0.33      0.06      0.11        16
+        NOUN       0.70      0.74      0.72      1587
+         NUM       0.85      0.88      0.86        75
+        PRON       0.91      0.93      0.92      1839
+       PROPN       0.96      0.81      0.88      1488
+       PUNCT       0.97      1.00      0.99      7227
+       SCONJ       0.74      0.67      0.70       368
+        VERB       0.74      0.64      0.69      1246
+
+    accuracy                           0.88     16443
+   macro avg       0.69      0.66      0.66     16443
+weighted avg       0.89      0.88      0.88     16443
+
